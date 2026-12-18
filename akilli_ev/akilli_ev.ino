@@ -13,11 +13,11 @@ const char *ssid = "Erim";  // bağlanılacak olan kablosuz ağın SSID si
 const char *password = "12345678";
 //------------Thingspeak Bilgileri----------//
 unsigned long kanal_numarasi = 3198792;
-const char *writeAPIkeyim = "KLUSMOMT8UU5A0GT";
-const char *readAPIkeyim = "QRMCPGK8G2KXGLPP";
+const char *writeAPIkeyim = "buraya api giriniz";
+const char *readAPIkeyim = "buraya api giriniz";
 //------------Firebase Bilgileri----------//
 #define FIREBASE_HOST "iot2025-erim-default-rtdb.firebaseio.com"  // veritabanının linki
-#define FIREBASE_AUTH "cbKrdYnlzKopkkhztp3zFMSLwOGEfWocvIEOMSgh"
+#define FIREBASE_AUTH "buraya api giriniz"
 
 //long deger = 111;
 
